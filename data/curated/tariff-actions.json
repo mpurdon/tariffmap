@@ -1054,9 +1054,9 @@
       "targets": [
         "ALL"
       ],
-      "title": "Section 232 tariff and minimum import prices on polysilicon, wafers, cells and modules",
+      "title": "Section 232 tariff and specific duties on polysilicon, wafers, cells and modules",
       "rate": 15,
-      "rateNote": "15% ad valorem on polysilicon ingots, wafers, cells and modules; raw polysilicon carries the minimum import price alone. Minimum import prices of $21/kg polysilicon, $100/kg ingots and wafers, $0.22/W cells and $0.38/W modules — an importer that cannot certify a first arm’s-length sale at or above the price owes the shortfall as a specific duty.",
+      "rateNote": "15% ad valorem on polysilicon ingots, doped wafers, chemical compounds, photovoltaic cells and modules, and on top of that a specific duty of $21/kg on polysilicon not in ingot form, $100/kg on ingots, wafers and compounds, $0.22/W on cells and $0.38/W on modules. Raw polysilicon that meets the price test pays the $21/kg specific duty alone, without the 15%. An importer meets the test by certifying that the first sale to an unaffiliated US buyer — of the import or of a downstream product made from it — will be at or above the applicable specific rate, or that the goods are sold under fixed price and fixed quantity terms in a contract finalised before 6 Aug 2026; CBP may adjust the duty assessed on those entries.",
       "hs": [
         "2804",
         "3818",
@@ -1065,16 +1065,17 @@
       "hsLabel": "polysilicon, solar wafers, cells, modules",
       "legalBasis": "Section 232",
       "effective": "2026-12-04",
-      "status": "announced",
+      "status": "active",
       "sources": [
         "https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states",
         "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
+        "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-07",
       "expires": null,
-      "exemptions": "For EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Section 232 duty plus the Column 1 rate is capped at 15% all-in; UK 10%",
-      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes."
+      "exemptions": "For the EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Column 1 rate plus the Section 232 duty is brought to 15% all-in; for the UK the duty is the Column 1 rate plus 10%. No additional duty falls on goods imported for a company under an onshoring plan approved by the Secretary of Commerce, or on silicon, chemical, cell and module goods not made from polysilicon. Goods dutiable under this measure are exempt from the Section 301 forced-labor duties.",
+      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes. A BIS notice published 7 Dec 2026 and effective 4 Dec 2026 set out the chapter 99 headings that carry the duties (9903.45.40–9903.45.53), which confirms the measure took effect on schedule; its revised Annex II supersedes Annex II of the proclamation. That notice also amended U.S. note 52(f) and heading 9903.05.90 so polysilicon and derivatives dutiable under Section 232 are exempt from the Section 301 forced-labor duties."
     },
     {
       "id": "us-122-surcharge",
@@ -1114,11 +1115,8 @@
         "MYS",
         "MEX",
         "PAK",
-        "PHL",
         "LKA",
-        "GBR",
-        "VNM",
-        "THA"
+        "GBR"
       ],
       "title": "Section 301 forced-labor tariff — tier 1 (10%)",
       "rate": 10,
@@ -1132,10 +1130,11 @@
       "sources": [
         "https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on",
         "https://globaltradealert.org/blog/forced-labour-section-301-final-action",
+        "https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "notes": "Replaced the Section 122 surcharge on expiry; applies in addition to existing Section 301 duties on China and Brazil.",
-      "lastVerified": "2026-10-01",
+      "notes": "Replaced the Section 122 surcharge on expiry; applies in addition to existing Section 301 duties on China and Brazil. Corrected 7 Dec 2026: the Philippines, Thailand and Vietnam had been recorded here at 10%, but USTR's notice at 91 FR 47318 determines 12.5% tariffs on each, so they were moved to tier 4.",
+      "lastVerified": "2026-12-07",
       "expires": null,
       "status": "active"
     },
@@ -1148,7 +1147,7 @@
       ],
       "title": "Section 301 forced-labor tariff — tier 2 (10% inclusive of MFN)",
       "rate": 10,
-      "rateNote": "Additional duty brings the total to 10%",
+      "rateNote": "Additional duty brings the sum of the MFN rate and the Section 301 duty to 10%; where a product's MFN rate already equals or exceeds 10%, the Section 301 duty is zero.",
       "hs": [
         "ALL"
       ],
@@ -1158,9 +1157,10 @@
       "sources": [
         "https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on",
         "https://globaltradealert.org/blog/forced-labour-section-301-final-action",
+        "https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-07",
       "expires": null,
       "status": "active"
     },
@@ -1174,7 +1174,7 @@
       ],
       "title": "Section 301 forced-labor tariff — tier 3 (12.5% inclusive of MFN)",
       "rate": 12.5,
-      "rateNote": "Additional duty brings the total to 12.5%",
+      "rateNote": "Additional duty brings the sum of the MFN rate and the Section 301 duty to 12.5%; where a product's MFN rate already equals or exceeds 12.5%, the Section 301 duty is zero.",
       "hs": [
         "ALL"
       ],
@@ -1184,9 +1184,10 @@
       "sources": [
         "https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on",
         "https://globaltradealert.org/blog/forced-labour-section-301-final-action",
+        "https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-07",
       "expires": null,
       "status": "active"
     },
@@ -1208,13 +1209,16 @@
         "NGA",
         "NOR",
         "PER",
+        "PHL",
         "RUS",
         "SAU",
         "SGP",
         "ZAF",
+        "THA",
         "TUR",
         "ARE",
-        "VEN"
+        "VEN",
+        "VNM"
       ],
       "title": "Section 301 forced-labor tariff — tier 4 (12.5%)",
       "rate": 12.5,
@@ -1228,9 +1232,11 @@
       "sources": [
         "https://www.hklaw.com/en/insights/publications/2026/07/and-the-tariff-beat-goes-on",
         "https://globaltradealert.org/blog/forced-labour-section-301-final-action",
+        "https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "notes": "The Philippines, Thailand and Vietnam were moved here from tier 1 on 7 Dec 2026: USTR's notice at 91 FR 47318 determines 12.5% tariffs on the products of each, not the 10% previously recorded.",
+      "lastVerified": "2026-12-07",
       "expires": null,
       "status": "active"
     },
@@ -1530,6 +1536,53 @@
       "lastVerified": "2026-09-13",
       "expires": null,
       "status": "active"
+    },
+    {
+      "id": "ca-canned-vegetables-safeguard-2026",
+      "imposer": "CAN",
+      "targets": [
+        "ALL"
+      ],
+      "except": [
+        "MEX",
+        "CHL",
+        "ISR",
+        "KOR",
+        "PER",
+        "COL"
+      ],
+      "title": "Canadian safeguard on canned vegetables (50% surtax above a tariff-rate quota)",
+      "rate": 50,
+      "rateNote": "Over-quota surtax on the value for duty, charged on top of customs duties, anti-dumping and countervailing duties and taxes; in quota the rate is 0%. The quota is liberalised and the surtax falls each year: 13,000,000 kg at 50% in period 1 (1 Dec 2026 to 30 Nov 2027), 13,260,000 kg at 45% in period 2, and 40% in the final period (1 Dec 2028 to 17 Jun 2029). The quota runs in quarterly subperiods and unused volume carries forward within a period.",
+      "rateHistory": [
+        {
+          "from": "2026-06-19",
+          "rate": 10
+        },
+        {
+          "from": "2026-12-01",
+          "rate": 50
+        }
+      ],
+      "hs": [
+        "200540",
+        "200551",
+        "200559",
+        "200580",
+        "200599"
+      ],
+      "hsLabel": "canned peas, beans, sweet corn and other canned vegetables",
+      "exemptions": "Goods originating in Canada; in Mexico, Chile, Israel or another CIFTA beneficiary; in Colombia, Korea, Panama or Peru; and in developing countries entitled to the General Preferential Tariff. Country reserves hold part of each subperiod's quota for substantial suppliers — 11% for the United States, 9% for the European Union and 14% for Thailand — leaving 66% unreserved.",
+      "legalBasis": "safeguard",
+      "effective": "2026-06-19",
+      "expires": "2029-06-17",
+      "status": "active",
+      "sources": [
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors238-eng.html",
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors135-eng.html"
+      ],
+      "lastVerified": "2026-12-07",
+      "notes": "Global safeguard under s. 55(1) of the Customs Tariff, after the CITT found on 9 Sep 2026 that a surge in canned vegetable imports was a principal cause of serious injury to Canadian producers; it found no injury from frozen vegetables. SOR/2026-135 imposed a provisional flat 10% surtax from 19 Jun 2026 for up to 200 days, and SOR/2026-238 (registered 20 Nov 2026, published 2 Dec 2026) replaced it with this tariff-rate quota in force 1 Dec 2026. The covered set changed at the same time: the United States was exempt from the provisional surtax but is covered by the final measure and holds an 11% quota reserve, while Colombia, Korea, Panama and Peru were newly exempted and have their provisional surtaxes refunded under SOR/2026-239. Over-quota entry is policed through import permits for item 196 of the Import Control List. The CITT has been directed to run a product-exclusion inquiry that may narrow the scope."
     },
     {
       "id": "cn-301-retaliation-2018",
