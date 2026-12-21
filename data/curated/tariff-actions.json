@@ -1065,16 +1065,18 @@
       "hsLabel": "polysilicon, solar wafers, cells, modules",
       "legalBasis": "Section 232",
       "effective": "2026-12-04",
-      "status": "announced",
+      "status": "active",
       "sources": [
         "https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states",
         "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
+        "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+        "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-14",
       "expires": null,
-      "exemptions": "For EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Section 232 duty plus the Column 1 rate is capped at 15% all-in; UK 10%",
-      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes."
+      "exemptions": "For EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Section 232 duty plus the Column 1 rate is capped at 15% all-in; UK 10%. Zero duty for companies holding a Commerce-approved onshoring agreement, within approved volumes and products. Goods classified in the covered provisions that contain no polysilicon are exempt. Goods subject to this measure are exempt from the Section 301 forced-labor duties.",
+      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes. Took effect on schedule: BIS published the chapter 99 headings on 7 Dec 2026 effective 4 Dec 2026, and on 8 Dec 2026 opened applications for the company-specific onshoring agreements that carry the zero rate."
     },
     {
       "id": "us-122-surcharge",
@@ -1850,6 +1852,43 @@
       ],
       "lastVerified": "2026-10-01",
       "notes": "Commission Implementing Regulation (EU) 2026/2133 of 18 Sep 2026, a provisional measure under Regulations (EU) 2015/478 and 2015/755 running 155 calendar days from 25 Sep 2026. Quotas are first-come, first-served: China 30,693.68 t, Japan 23,103.61 t, Korea 4,789.93 t and 5,360.39 t for other eligible origins. The duty also reaches cores already incorporated in transformers under headings 8504 21 to 8504 34."
+    },
+    {
+      "id": "us-201-quartz-2026",
+      "imposer": "USA",
+      "targets": [
+        "ALL"
+      ],
+      "except": [
+        "AUS",
+        "CAN",
+        "COL",
+        "ISR",
+        "KOR",
+        "MEX",
+        "PER",
+        "SGP"
+      ],
+      "title": "Section 201 safeguard quota on quartz surface products",
+      "rate": 50,
+      "rateNote": "Four-year tariff-rate quota. Over-quota imports pay 50% in year one, falling to 49%, 48% and 47%; in-quota imports pay 25%, falling to 23%, 21% and 19%. The year-one quota is reported at about 13.0 million square metres, split into four equal quarterly tranches with unused volume carried into the next quarter, and rising each year. The duty is additional to the normal chapter 68 and 70 rates, and the existing anti-dumping and countervailing duty orders on quartz surface products are unaffected. Rates and quota volumes are from trade reporting, not from the proclamation's annex, which the Federal Register publishes only as scanned images.",
+      "hs": [
+        "681099",
+        "702000"
+      ],
+      "hsLabel": "engineered quartz surface products",
+      "exemptions": "Australia, Canada, Mexico, Colombia, Israel, Korea, Panama, Peru, Singapore, the CAFTA-DR countries (Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua) and CBERA beneficiaries are excluded and their imports are not counted against the quota. Jordan and the developing countries listed in Note 41(c) are excluded for as long as each holds under 3% of total imports and all of them together hold under 9%; USTR may remove a country from that list if either threshold is crossed. Quarried stone such as granite and marble is outside the scope.",
+      "legalBasis": "safeguard",
+      "effective": "2026-08-15",
+      "expires": "2030-08-14",
+      "status": "active",
+      "sources": [
+        "https://www.federalregister.gov/documents/2026/08/05/2026-15975/to-facilitate-positive-adjustment-to-competition-from-imports-of-quartz-surface-products",
+        "https://www.govinfo.gov/content/pkg/FR-2026-08-05/pdf/2026-15975.pdf",
+        "https://www.stoneworld.com/articles/95779-trump-imposes-four-year-tariff-rate-quota-on-imported-quartz-surface-products"
+      ],
+      "lastVerified": "2026-12-14",
+      "notes": "Proclamation 11051 of 31 Jul 2026 under sections 201 and 203 of the Trade Act of 1974, following the ITC's affirmative serious-injury determination of 18 May 2026. Covers HTSUS 6810.99.0020, 6810.99.0040 and 7020.00.6000. Goods admitted to foreign-trade zones from 15 Aug 2026 must enter as privileged foreign status. The developing-country list in Note 41(c), the quota quantities and the duty rates sit in the proclamation's annex, which is published only as page images; the figures in rateNote therefore rest on trade reporting and should be confirmed against the HTSUS. Entities excluded by the proclamation but absent from the map — Panama, the CAFTA-DR countries and the CBERA beneficiaries — are named in exemptions rather than added to capitals.json, since they are carve-outs rather than targets."
     }
   ]
 }
