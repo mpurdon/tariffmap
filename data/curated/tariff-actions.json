@@ -1008,7 +1008,7 @@
       ],
       "title": "Section 232 tariffs on unmanned aircraft systems",
       "rate": 100,
-      "rateNote": "100% on drones over 25 kg, thermal imagers and docking stations; 25% on consumer drones",
+      "rateNote": "100% on unmanned aircraft systems over 25 kg maximum take-off weight, systems with thermal imaging, docking stations and the critical components in Annex I; 25% on systems of 25 kg or less without thermal imaging. The 25% duty on the Annex III components, which include parts for systems over 25 kg used for retail delivery or agriculture or sold to the Department of War, starts 9 Feb 2027.",
       "hs": [
         "8806"
       ],
@@ -1016,11 +1016,15 @@
       "legalBasis": "Section 232",
       "effective": "2026-09-03",
       "sources": [
+        "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+        "https://www.federalregister.gov/documents/2026/08/19/2026-16979/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-12-21",
       "expires": null,
-      "status": "active"
+      "status": "active",
+      "exemptions": "Companies on the Department of War Blue UAS Cleared List, the Blue UAS Framework or the FCC Conditional Approval List as of 2 Sep 2026 pay nothing on the listed products and their components until 9 Feb 2027, 180 days after the proclamation. Companies with a Commerce-approved onshoring plan may import covered products and production equipment duty-free, in volumes matching the planned US output, while the US facility is under construction; applications opened 15 Dec 2026 and tariff benefits can be rescinded retroactively for fraud.",
+      "notes": "Proclamation 11055 of 13 Aug 2026, 91 FR 53699. Duties apply on top of other duties and charges unless the proclamation says otherwise."
     },
     {
       "id": "us-232-drones-deal",
@@ -1042,11 +1046,14 @@
       "legalBasis": "deal",
       "effective": "2026-09-03",
       "sources": [
+        "https://www.federalregister.gov/documents/2026/08/19/2026-16979/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-12-21",
       "expires": null,
-      "status": "active"
+      "status": "active",
+      "rateNote": "Clause (4) of Proclamation 11055 caps the duty, including the Column 1 rate, at 15% for products of Japan, South Korea, Taiwan, Switzerland, Liechtenstein and EU member states, and at 10% for the United Kingdom. The cap applies only where the importer certifies that substantially all critical components and technology are products of the United States or one of those partners; otherwise the 100% and 25% rates apply.",
+      "notes": "Proclamation 11055 of 13 Aug 2026, 91 FR 53699, clause (4)."
     },
     {
       "id": "us-232-polysilicon",
@@ -1065,16 +1072,17 @@
       "hsLabel": "polysilicon, solar wafers, cells, modules",
       "legalBasis": "Section 232",
       "effective": "2026-12-04",
-      "status": "announced",
+      "status": "active",
       "sources": [
+        "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
         "https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states",
         "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-21",
       "expires": null,
       "exemptions": "For EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Section 232 duty plus the Column 1 rate is capped at 15% all-in; UK 10%",
-      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes."
+      "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes. BIS confirmed the duties took effect at 12:01 a.m. eastern time on 4 Dec 2026, publishing the chapter 99 headings that implement them and excluding goods covered by this measure from the Section 301 forced-labor duties of 24 Jul 2026."
     },
     {
       "id": "us-122-surcharge",
@@ -1426,22 +1434,67 @@
       ],
       "title": "Canadian steel tariff-rate quotas (50% surtax above quota)",
       "rate": 50,
-      "rateNote": "Over-quota surtax; quotas set at 50% of 2024 volumes for non-FTA countries and 100% for FTA partners; extra 25% on steel melted and poured in China",
+      "rateNote": "Over-quota surtax of 50% of the value for duty. Tariff-free quotas were cut on 26 Dec 2025 to 20% of 2024 import volumes for countries with no free trade agreement in force with Canada and to 75% of 2024 volumes for non-CUSMA FTA partners, allocated as quarterly totals with a per-country percentage cap on each. A separate 25% surtax applies to steel goods containing steel melted and poured in China.",
       "hs": [
         "72",
         "73"
       ],
       "hsLabel": "steel mill products",
-      "exemptions": "CUSMA partners",
+      "exemptions": "CUSMA partners are outside the quotas. Remission of the 50% surtax is granted under the Surtax on Imports of Certain Steel Goods Remission Order, 2025, restructured on 7 Dec 2026: the schedules now sit in the Consolidated List of Remission of Surtax on the Importation of Certain Steel Goods, version 1 of 3 Dec 2026, published by Finance Canada and incorporated by reference. It covers products with no domestic alternative (94 items added in Dec 2026), time-limited company-specific remissions (256 items added), goods imported for health care, public health, public safety, national defence and national security, and goods in transit on 1 Aug 2025 or 26 Dec 2025. Claims go to the Minister of Public Safety within two years of importation and only where no other relief was granted. Remitted goods remain technically subject to the quotas.",
       "legalBasis": "safeguard",
       "effective": "2025-06-27",
       "sources": [
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/sor-dors268-eng.html",
+        "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-31/html/sor-dors266-eng.html",
         "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/",
         "https://www.cfib-fcei.ca/en/site/us-tariffs"
       ],
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-12-21",
       "expires": null,
-      "status": "active"
+      "status": "active",
+      "notes": "Order Imposing a Surtax on the Importation of Certain Steel Goods (SOR/2025-148, in force 27 Jun 2025), amended 1 Aug 2025 (SOR/2025-155, quotas cut to 50% of 2024 volumes for non-FTA origins, new 100% quotas for non-CUSMA FTA partners, five product classes split into 23 subcategories) and 26 Dec 2025 (SOR/2025-266, quotas cut again to 20% and 75%). Quotas are administered by Global Affairs Canada through shipment-specific import permits under item 82 of the Import Control List; imports without a permit are assessed the 50% surtax by CBSA."
+    },
+    {
+      "id": "ca-steel-derivative-2025",
+      "imposer": "CAN",
+      "targets": [
+        "ALL"
+      ],
+      "title": "Canadian 25% surtax on steel derivative products",
+      "rate": 25,
+      "rateNote": "25% of the value for duty on the steel derivative goods listed in the schedule to the order: prefabricated buildings and structures, wire, stranded wire, cable, chain, fasteners, springs, base-metal mountings, lamps and metal furniture. Charged on top of customs duties and any anti-dumping or countervailing duties.",
+      "hs": [
+        "3925",
+        "7216",
+        "7308",
+        "7312",
+        "7313",
+        "7314",
+        "7315",
+        "7317",
+        "7318",
+        "7320",
+        "7325",
+        "7326",
+        "7614",
+        "8302",
+        "9401",
+        "9403",
+        "9405",
+        "9406"
+      ],
+      "hsLabel": "steel derivatives: structures, wire, fasteners, chain, metal furniture",
+      "exemptions": "Does not stack with Canada’s other steel surtaxes: goods already surtaxed under the China Surtax Order (2024), the United States Surtax Order (Steel and Aluminum 2025), the Order Imposing a Surtax on the Importation of Certain Steel Goods or the Steel Goods and Aluminum Goods Surtax Order are excluded. Also excluded: casual goods, goods classified under Chapter 98, goods imported before 1 Jul 2026 for use in manufacturing motor vehicles, chassis, their parts and accessories or for use in aircraft, ground flying trainers and spacecraft and their parts, utility wind towers of tariff item 7308.20.00 installed in energy projects west of the Ontario–Manitoba border, and goods in transit on 26 Dec 2025.",
+      "legalBasis": "safeguard",
+      "effective": "2025-12-26",
+      "expires": null,
+      "status": "active",
+      "sources": [
+        "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-31/html/sor-dors267-eng.html",
+        "https://gazette.gc.ca/rp-pr/p2/2025/2025-12-31/html/sor-dors266-eng.html"
+      ],
+      "lastVerified": "2026-12-21",
+      "notes": "Steel Derivative Goods Surtax Order, SOR/2025-267, made under subsection 53(2) and paragraph 79(a) of the Customs Tariff, registered 11 Dec 2025 and in force 26 Dec 2025. Finance Canada introduced it alongside the Dec 2025 quota cuts to stop indirect steel trade bypassing the steel mill product quotas; Canadian imports of steel derivatives rose from about $8 billion in 2021 to about $11 billion in 2024."
     },
     {
       "id": "ca-counter-us-2026-09-08",
