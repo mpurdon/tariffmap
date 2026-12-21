@@ -1071,7 +1071,7 @@
         "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
         "https://www.tradecomplianceresourcehub.com/2026/09/10/trump-2-0-tariff-tracker/"
       ],
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-11-30",
       "expires": null,
       "exemptions": "For EU, Japan, Korea, Taiwan, Switzerland and Liechtenstein the Section 232 duty plus the Column 1 rate is capped at 15% all-in; UK 10%",
       "notes": "Proclamation 11052 of 6 Aug 2026, effective 4 Dec 2026. BIS restricted pre-effective-date stockpiling from 22 Sep to 3 Dec 2026, barring further entries by importers running substantially above their historic volumes."
@@ -1383,13 +1383,16 @@
       "effective": "2025-03-13",
       "sources": [
         "https://www.canada.ca/en/department-finance/news/2025/08/canada-to-remove-counter-tariffs-on-cusma-compliant-goods.html",
-        "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/"
+        "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/",
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html"
       ],
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-11-30",
       "expires": null,
       "status": "active",
       "coveredTradeUsd": 11400000000.0,
-      "coveredTradeNote": "C$15.6B (~US$11B) of US steel and aluminum, per Finance Canada"
+      "coveredTradeNote": "C$15.6B (~US$11B) of US steel and aluminum, per Finance Canada",
+      "exemptions": "Remission under the United States Surtax Remission Order (2025), as amended by SOR/2026-235 (registered Nov 5, 2026, in force Nov 9, 2026). Horizontal remission covers goods imported by or on behalf of public health, public safety, national defence and national security entities and, newly, public education entities, and goods used as inputs in Canadian manufacturing or processing, in agricultural production and in food and beverage packaging. SOR/2026-235 repealed the Order's own Schedules 1 to 6 and moved the product and company lists into Finance Canada's Consolidated List of Remission on U.S. Surtaxes, version 1.0 of Nov 3, 2026. For this Order the entity-based remission and the manufacturing-input remission on goods in its Schedules 1 and 1.1 now run to imports made before Jul 1, 2028; the input remission for goods in Schedules 2 and 2.1 lapsed on Feb 1, 2026.",
+      "notes": "United States Surtax Order (Steel and Aluminum 2025). Which of Schedules 1/1.1 and 2/2.1 holds steel and which holds aluminum was not confirmed from the Order text, so the remission deadlines above are stated by schedule rather than by metal."
     },
     {
       "id": "ca-counter-us-autos-2025",
@@ -1403,14 +1406,15 @@
         "8703"
       ],
       "hsLabel": "US-assembled vehicles not meeting CUSMA rules",
-      "exemptions": "CUSMA-compliant vehicles; non-Canadian/Mexican content only",
+      "exemptions": "CUSMA-compliant vehicles; non-Canadian/Mexican content only. Remission under the United States Surtax Remission Order (2025), as amended by SOR/2026-235 (registered Nov 5, 2026, in force Nov 9, 2026). Horizontal remission covers goods imported by or on behalf of public health, public safety, national defence and national security entities and, newly, public education entities, and goods used as inputs in Canadian manufacturing or processing, in agricultural production and in food and beverage packaging. SOR/2026-235 repealed the Order's own Schedules 1 to 6 and moved the product and company lists into Finance Canada's Consolidated List of Remission on U.S. Surtaxes, version 1.0 of Nov 3, 2026. The entity-based remission in section 1 reaches this Order and runs to imports made before Jul 1, 2028; the manufacturing-input remission does not apply to it.",
       "legalBasis": "countermeasure",
       "effective": "2025-04-09",
       "sources": [
         "https://www.blakes.com/insights/us-canada-tariffs-timeline-of-key-dates-and-documents/",
-        "https://www.cfib-fcei.ca/en/site/us-tariffs"
+        "https://www.cfib-fcei.ca/en/site/us-tariffs",
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html"
       ],
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-11-30",
       "expires": null,
       "status": "active"
     },
@@ -1474,14 +1478,16 @@
       "effective": "2026-09-08",
       "sources": [
         "https://www.canada.ca/en/department-finance/news/2026/08/list-of-products-from-the-united-states-subject-to-counter-tariffs-effective-september-8-2026.html",
-        "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html"
+        "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html",
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html"
       ],
       "notes": "'Dollar for dollar' response announced Aug 25, 2026 after US–Canada talks collapsed. The US answered with import bans effective Sept 29.",
-      "lastVerified": "2026-09-13",
+      "lastVerified": "2026-11-30",
       "expires": null,
       "status": "active",
       "coveredTradeUsd": 20100000000.0,
-      "coveredTradeNote": "C$27.6B (~US$20B) of US imports, per Finance Canada"
+      "coveredTradeNote": "C$27.6B (~US$20B) of US imports, per Finance Canada",
+      "exemptions": "Remission under the United States Surtax Remission Order (2025), as amended by SOR/2026-235 (registered Nov 5, 2026, in force Nov 9, 2026). Horizontal remission covers goods imported by or on behalf of public health, public safety, national defence and national security entities and, newly, public education entities, and goods used as inputs in Canadian manufacturing or processing, in agricultural production and in food and beverage packaging. SOR/2026-235 repealed the Order's own Schedules 1 to 6 and moved the product and company lists into Finance Canada's Consolidated List of Remission on U.S. Surtaxes, version 1.0 of Nov 3, 2026. SOR/2026-235 also added a new Schedule 4.2 of company-specific remissions that applies to this Order alone, for named importers on goods entered on or after Sep 8, 2026."
     },
     {
       "id": "ca-ev-chn-2024",
@@ -1780,6 +1786,33 @@
       "lastVerified": "2026-09-13",
       "expires": null,
       "status": "active"
+    },
+    {
+      "id": "eu-hybrid-safeguard-2026",
+      "imposer": "EUN",
+      "targets": [
+        "ALL"
+      ],
+      "title": "EU safeguard capping imports of hybrid passenger vehicles",
+      "rate": null,
+      "rateNote": "A quantitative restriction rather than a duty. Country-specific quotas for origins with a substantial interest in supplying the EU market, plus a residual quota for all other origins; the first quota period runs Dec 1, 2026 to Feb 28, 2027. Vehicles entering within their origin's quota keep their normal customs treatment, and once a quota is exhausted further vehicles of that origin are reported to be refused entry rather than charged a higher rate. Quota volumes are not recorded here because the Official Journal text could not be read; see notes.",
+      "hs": [
+        "870340",
+        "870360"
+      ],
+      "hsLabel": "hybrid and plug-in hybrid passenger cars",
+      "exemptions": "Battery electric vehicles are outside the scope, and extended-range electric vehicles are reported to be excluded. The measure applies to imports only, so hybrids built inside the EU are unaffected.",
+      "legalBasis": "safeguard",
+      "effective": "2026-12-01",
+      "expires": "2027-06-18",
+      "status": "announced",
+      "sources": [
+        "https://policy.trade.ec.europa.eu/news/commission-imposes-provisional-import-quotas-hybrid-passenger-vehicles-2026-11-24_en",
+        "https://eur-lex.europa.eu/eli/reg_impl/2026/2614/oj",
+        "https://globaltradealert.org/state-act/101499-eu-initiation-of-safeguard-investigation-on-imports-of-certain-new-hybrid-vehicles"
+      ],
+      "lastVerified": "2026-11-30",
+      "notes": "Commission Implementing Regulation (EU) 2026/2614, published in the Official Journal on Nov 24, 2026, a provisional safeguard under Regulations (EU) 2015/478 and 2015/755 running 200 days from Dec 1, 2026 to Jun 18, 2027. The investigation (case SAFE013) was opened on the Commission's own initiative on Oct 30, 2026 after imports rose about 49 percent, from 957,965 units in 2023 to 1,423,691 in the year to Jun 30, 2026, and it is still in progress, so definitive measures may differ. CAVEAT: the regulation itself could not be read. eur-lex.europa.eu answers automated requests with an empty HTTP 202 bot challenge and ec.europa.eu, where the Commission press release now lives, is not in this environment's allowed hosts. The measure, its date and its provisional nature come from the Commission's own trade-news page, read directly, and the regulation number and Dec 1 start are corroborated by Global Trade Alert. The quota structure, the 200-day term and the refusal-of-entry mechanism rest on secondary reporting, and published per-country quota volumes disagree between outlets, so none is recorded. Verify against the Official Journal before relying on the mechanism."
     },
     {
       "id": "mx-nonfta-2026",
